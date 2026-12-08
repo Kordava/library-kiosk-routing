@@ -1,0 +1,35 @@
+{
+  "group": [
+    "oak",
+    "ash",
+    "elm"
+  ],
+  "actions": [
+    [
+      "dispatch"
+    ],
+    [
+      "dispatch"
+    ],
+    [
+      "offline",
+      "ash"
+    ],
+    [
+      "dispatch"
+    ],
+    [
+      "dispatch"
+    ],
+    [
+      "online",
+      "ash"
+    ],
+    [
+      "dispatch"
+    ],
+    [
+      "dispatch"
+    ]
+  ]
+}

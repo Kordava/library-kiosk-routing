@@ -1,0 +1,25 @@
+{
+  "routes": [
+    "oak",
+    "ash",
+    "elm",
+    "oak",
+    "ash",
+    "elm"
+  ],
+  "availability": [
+    {
+      "excluded": [
+        "ash"
+      ]
+    },
+    {
+      "excluded": []
+    }
+  ],
+  "handled": {
+    "oak": 2,
+    "ash": 2,
+    "elm": 2
+  }
+}
